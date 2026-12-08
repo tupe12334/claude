@@ -705,6 +705,10 @@ This will:
 4. Publish to npm
 5. Create GitHub release
 
+## Related projects
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
+
 ## License
 
 MIT
